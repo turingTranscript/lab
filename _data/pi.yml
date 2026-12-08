@@ -1,11 +1,11 @@
+# See README.md (Data Files) for the fields used in this file.
 # Optional: detailed education and bio for the About page.
 # Basic info (name, photo, links) now lives in _config.yml.
 # Delete this file if you only need the basics.
-
 # EXAMPLE -- replace or delete
 - education:
-    - "(1942) Ph.D. Physics, Princeton University"
-    - "(1939) B.S. Physics, Massachusetts Institute of Technology"
+    - "(2021) Ph.D. Quantitative Biology, The University of Texas at Arlington"
+    - "(2016) B.Tech. Biotechnology, Anna University (Kumaraguru College of Technology)"
   educationshort:
-    - "(1942) Ph.D. Physics, Princeton"
-    - "(1939) B.S. Physics, MIT"
+    - "(2021) Ph.D. Quantitative Biology, UTA"
+    - "(2016) B.Tech. Biotech, Anna University"

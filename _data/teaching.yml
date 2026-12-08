@@ -1,21 +1,141 @@
 # Courses, shown on the Teaching page in the order listed.
-# Each entry needs: course, title
-# Optional: term, role, url, description
+# Required: course, title
+# Optional: level (Undergraduate / Postgraduate / UG + PG), credits, ltp (lecture-tutorial-practical hours),
+#           type (Core / Elective), audience, coteacher, description, url, syllabus (path to a PDF in your site),
+#           offerings: a list of {term, students}. Each term becomes a point on the timeline, newest first.
+#           Write terms as '<Season> <Year>' (Spring, Summer, Fall/Autumn/Monsoon, Winter) so they sort correctly.
+# Replace the credits, L-T-P and student numbers below with your real ones.
 
-- course: Physics 1, 2, 3
-  title: The Feynman Lectures on Physics
-  term: 1961-63
-  url: https://www.feynmanlectures.caltech.edu/
+- course: AI3205
+  title: Computational Biology
+  level: Undergraduate
+  type: Elective
+  credits: 3
+  ltp: 3-0-0
+  audience: Computer Science and AI
+  url: https://turingTranscript.github.io
+  offerings:
+    - term: Spring 2027
+      students: ~80
+  description: >
 
-- course: Physics 219
-  title: Quantum Computing
-  term: 1986
 
-- course: Graduate Seminar
-  title: Quantum Electrodynamics
-  term: 1953-88
+- course: CB1209
+  title: Workshop in Python
+  level: Undergraduate
+  type: Core
+  credits: 2
+  ltp: 1-0-2
+  audience: Biotech & Comp Bio, Year 2
+  url: https://turingTranscript.github.io
+  offerings:
+    - term: Spring 2027
+      students: 120
+  description: >
+    A core course for Biotechnology and Computational Biology undergraduates that teaches
+    programming from the ground up, with no prior coding experience assumed. Students learn
+    Python basics and then use Biopython to read, manipulate and analyse DNA and protein
+    sequences, with weekly hands-on labs tied to real biological problems.
 
-- course: Physics X
-  title: Informal undergraduate Q&A sessions
-  term: 1961-78
-  description: Weekly sessions where undergraduates could ask about anything in physics.
+- course: CB2209
+  title: Machine Learning Workshop
+  level: Undergraduate
+  type: Core
+  credits: 1
+  ltp: 0-0-2
+  audience: Comp Bio, Year 2
+  url: https://turingTranscript.github.io
+  offerings:
+    - term: Spring 2027
+      students: 40
+  description: >
+    A core course for Computational Biology undergraduates.
+
+
+- course: BT2113
+  title: Python and Biopython for Biotechnologists
+  level: Undergraduate
+  type: Core
+  credits: 3
+  ltp: 2-0-2
+  audience: Biotech & Comp Bio, Year 2
+  url: https://turingTranscript.github.io
+  offerings:
+    - term: Fall 2026
+      students: 120
+    - term: Fall 2025
+      students: 80
+  # description: >
+  #   A core course for Biotechnology and Computational Biology undergraduates that teaches
+  #   programming from the ground up, with no prior coding experience assumed. Students learn
+  #   Python basics and then use Biopython to read, manipulate and analyse DNA and protein
+  #   sequences, with weekly hands-on labs tied to real biological problems.
+
+- course: BT3122
+  title: Bioinformatics and Computational Biology
+  level: Undergraduate
+  type: Core
+  credits: 4
+  ltp: 3-0-2
+  audience: Biotech & Comp Bio, Year 3
+  url: https://turingTranscript.github.io
+  offerings:
+    - term: Fall 2026
+      students: 50
+    - term: Fall 2025
+      students: 60
+  # description: >
+  #   An introduction to the computational methods behind modern biology, from sequence
+  #   alignment and database searching to phylogenetics and gene expression analysis.
+  #   Students learn how the core algorithms work and when to trust their results.
+
+- course: CB3002
+  title: Evolutionary Genomics
+  level: Undergraduate
+  type: Elective
+  credits: 3
+  ltp: 3-0-0
+  audience: Comp Bio, Year 3
+  offerings:
+    - term: Spring 2026
+      students: 25
+    - term: Spring 2025
+      students: 15
+  # description: >
+  #   How genomes change over time and what those changes reveal about adaptation,
+  #   speciation and the evolution of sex chromosomes, taught through primary literature
+  #   and real comparative genomic data.
+
+- course: CB3210/CB5211
+  title: Computational Genomics
+  level: UG + PG
+  type: Core
+  credits: 3
+  ltp: 2-0-2
+  audience: Comp Bio Year 3 & M.Tech
+  coteacher: Dr. Ravi Kiran Donthu
+  offerings:
+    - term: Spring 2026
+      students: 40
+    - term: Spring 2025
+      students: 40
+  # description: >
+  #   A hands-on course on analysing sequencing data: genome assembly, read mapping,
+  #   variant calling and RNA-seq on the Linux command line, with an emphasis on
+  #   reproducible, well-checked workflows.
+
+- course: BT2219
+  title: AI and Data Science for Biotechnologists
+  level: Undergraduate
+  type: Core
+  credits: 3
+  ltp: 2-0-2
+  audience: Biotech, Year 2
+  coteacher: Dr. Bipin Singh
+  offerings:
+    - term: Spring 2026
+      students: 60
+  # description: >
+  #   The data science and machine learning methods changing biological research: cleaning
+  #   and visualising data, then building and evaluating models, with case studies that show
+  #   both what AI can do and where it can mislead.

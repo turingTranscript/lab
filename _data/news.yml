@@ -1,20 +1,12 @@
+# See README.md (Data Files) for the fields used in this file.
 # News items shown on the home page sidebar.
 # The 3 most recent are shown; all appear on /allnews.
 # Each entry needs: date, headline
-- date: 6 February, 1986
-  headline: "Appointed to the Rogers Commission investigating the Space Shuttle Challenger disaster"
+- date: 10 Dec, 2026
+  headline: "Aditi is visiting Dr. Agashe's Lab @ NCBS, Bengaluru to learn more about beetle maintenance."
 
-- date: 1 January, 1980
-  headline: "National Medal of Science awarded by President Carter"
+- date: 16 Sep, 2026
+  headline: "Gayathri is going to Hiroshima University for her thesis work as an exchange student. Konnichiwa Japan."
 
-- date: 21 October, 1965
-  headline: "Awarded the Nobel Prize in Physics for contributions to quantum electrodynamics"
-
-- date: 1 September, 1961
-  headline: "The Feynman Lectures on Physics begins publication"
-
-- date: 1 June, 1959
-  headline: "Delivered 'There's Plenty of Room at the Bottom' talk at Caltech APS meeting"
-
-- date: 1 January, 1951
-  headline: "Joined the faculty at California Institute of Technology"
+- date: 6 June, 2026
+  headline: "Shrinidhi has secured a DHR-BRET fellowship. Congratulations to her!"

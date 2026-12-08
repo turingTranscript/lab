@@ -1,20 +1,53 @@
+# See README.md (Data Files) for the fields used in this file.
 # Current students and postdocs.
 # Each entry needs: name, photo, info
 # Optional: email, website, scholar, github
 # Photos go in images/ or images/team/
+- name: Shrinidhi Sahadevan
+  photo: placeholder.svg          # place in images/ or images/team/
+  info: PhD Student, started Fall 2025
+  email: se25plsc006[at]mahindrauniversity[dot]edu[dot]in
+  website: https://alice.dev
+  github: https://github.com/nid-schadz
 
-- name: George Zweig
-  photo: team/george-zweig.svg
-  info: PhD Student, Quark Model
+- name: Meenakshi Gubba
+  photo: placeholder.svg
+  info: B.Tech student, Started Fall 2024
+  email: se24ucab021[at]mahindrauniversity[dot]edu[dot]in
+  # website:
+  # github:
 
-- name: Albert Hibbs
-  photo: team/albert-hibbs.svg
-  info: PhD Student, Quantum Mechanics
+- name: Aditi Praturi
+  photo: placeholder.svg
+  info: B.Tech student, Started Spring 2026
+  email: se24ubit040[at]mahindrauniversity[dot]edu[dot]in
+  # website:
+  # github:
 
-- name: Thomas Curtright
-  photo: team/thomas-curtright.svg
-  info: PhD Student, Quantum Field Theory
+- name: Saniya Arshad Ali
+  photo: placeholder.svg
+  info: M.Tech Student, started Fall 2025
+  email: se25mbds010[at]mahindrauniversity[dot]edu[dot]in
+  # website:
+  # github:
 
-- name: "This could be you!"
-  photo: rock.jpg
-  info: See openings for more info
+- name: Ayush Abhijit Balekar
+  photo: placeholder.svg
+  info: B.Tech student, Started Fall 2026
+  email: se24umbt006[at]mahindrauniversity[dot]edu[dot]in
+  # website:
+  # github:
+
+- name: Sindhu Vejalla
+  photo: placeholder.svg
+  info: B.Tech student, Started Fall 2026
+  email: se24ubit030[at]mahindrauniversity[dot]edu[dot]in
+  # website:
+  # github:
+
+- name: Vedam Venkata Gayathri
+  photo: placeholder.svg
+  info: B.Tech student, Started Spring 2025
+  email: se23ucab021[at]mahindrauniversity[dot]edu[dot]in
+  # website:
+  # github:
